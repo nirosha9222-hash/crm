@@ -1,0 +1,9 @@
+{
+  "appId": "com.nnfashion.crm",
+  "appName": "N&N Fashion CRM",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true
+  }
+}
